@@ -51,3 +51,4 @@
   - Ensure your viewer uses a monospaced font and no line wrapping.
 - Unexpected characters
   - Confirm your terminal encoding supports the symbols you print.
+
